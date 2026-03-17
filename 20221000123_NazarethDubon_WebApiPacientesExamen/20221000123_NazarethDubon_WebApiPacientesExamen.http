@@ -1,0 +1,6 @@
+@_20221000123_NazarethDubon_WebApiPacientesExamen_HostAddress = http://localhost:5281
+
+GET {{_20221000123_NazarethDubon_WebApiPacientesExamen_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
